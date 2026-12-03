@@ -1,34 +1,9 @@
-**Junior Cybersecurity Engineer** · 3rd-year Cybersecurity Engineering student
+**Junior Cybersecurity Engineer**
 
-![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=flat-square&logo=comptia&logoColor=white)
-![Now](https://img.shields.io/badge/now-security%20engineer-1f6feb?style=flat-square)
-![Goal](https://img.shields.io/badge/goal-security%20architect-2ea043?style=flat-square)
+I build monitoring systems and write tests to see which attacks they catch. I also coordinate security testing projects with a few classmates. We use the Proxmox lab I run at home.
 
-I'm after the whole field: how systems are built, how they get broken into and how all of that gets caught. Right now I'm deep in the defensive end, building a SOC lab from scratch. Breaking into it properly is next.
+On our current SOC automation project, my teammates built the individual steps for triaging alerts, and I connected them in n8n and deployed the workflow. I also test the detections we rely on. In one test, I uploaded a web shell to our test app and Wazuh never raised an alert. That gap is still open.
 
-#### Currently building: SOC Automation Lab
+Next I want to try a local language model for alert triage. One question I want to test is whether an instruction buried in a log entry can change what the model tells an analyst.
 
-A side project I'm building with friends, aimed at alert fatigue. The target is to take ~1,000 raw alerts, deduplicate, group and enrich them, and leave an analyst with ~10 incidents that actually need a human.
-
-```mermaid
-flowchart LR
-    A["Wazuh + Suricata<br/>~1,000 alerts"] --> B["Shuffle<br/>SOAR"]
-    B --> C["Cortex + MISP<br/>enrichment"]
-    C --> D["Scoring<br/>& dedup"]
-    D --> E["TheHive<br/>~10 incidents"]
-```
-
-I built the lab and keep it running:
-
-- **Network:** a Proxmox host behind OPNsense, with separate VLANs for victims, SOC tooling and the attacker box, and WireGuard access for the rest of the crew.
-- **Telemetry:** Wazuh agents on an AD domain controller, Windows workstations, a Linux web server and the firewall itself. Sysmon on every Windows host, Suricata alerts going through the same pipeline.
-- **Detection testing:** a deliberately vulnerable web app that we attack from Kali to see what gets caught.
-
-
-→ [soc-automation-lab](https://github.com/ORG-OR-USER/soc-automation-lab)
-
-
-#### Off-screen
-Urbex: abandoned factories and old hospitals, but also tunnels, rooftops and the kind of infrastructure most people only see from the outside.
-
-<sub>Find me on [LinkedIn](https://www.linkedin.com/in/antonich2508/). Always happy to talk detection engineering, home labs or a good abandoned building.</sub>
+I’m in my third year of cybersecurity engineering and hold CompTIA Security+. Outside security, I’m into urbex. I like exploring abandoned factories and old hospitals.
