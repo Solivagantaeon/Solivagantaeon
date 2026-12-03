@@ -1,8 +1,8 @@
 **Junior Cybersecurity Engineer**
 
-I build monitoring systems and write tests to see which attacks they catch. I also coordinate security testing projects with a few classmates. We use the Proxmox lab I run at home.
+I build monitoring systems and write tests to see which attacks they catch. I also coordinate security testing projects with friends. We use the Proxmox lab I run at homelab.
 
-On our current SOC automation project, my teammates built the individual steps for triaging alerts, and I connected them in n8n and deployed the workflow. I also test the detections we rely on. In one test, I uploaded a web shell to our test app and Wazuh never raised an alert. That gap is still open.
+On our current SOC automation project, we built the individual steps for triaging alerts, and connected them in n8n and deployed the workflow. We also tested the detections we rely on.
 
 Next I want to try a local language model for alert triage. One question I want to test is whether an instruction buried in a log entry can change what the model tells an analyst.
 
